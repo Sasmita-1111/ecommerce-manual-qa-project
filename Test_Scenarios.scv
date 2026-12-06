@@ -1,0 +1,12 @@
+Scenario_ID,Module,Test_Scenario,Test_Type,Priority
+TS_01,Authentication,Verify user login with valid credentials,Positive,High
+TS_02,Authentication,Verify user login fails with invalid password or locked account,Negative,High
+TS_03,Product Search & Catalog,Verify searching products by valid keyword returns matching items,Positive,High
+TS_04,Product Search & Catalog,Verify behavior when searching with no matching results or special characters,Negative,Medium
+TS_05,Product Details,Verify product name price description and stock status display accurately,Positive,High
+TS_06,Shopping Cart,Verify adding single and multiple products updates cart count and total price,Positive,High
+TS_07,Shopping Cart,Verify removing items or updating quantities recalculates cart subtotal accurately,Positive,High
+TS_08,Shopping Cart,Verify cart behavior when quantity exceeds available stock or is set to zero,Negative,Medium
+TS_09,Checkout & Order,Verify completing checkout with valid shipping details generates an order confirmation,Positive,High
+TS_10,Checkout & Order,Verify checkout blocks submission when required address or payment fields are empty,Negative,High
+TS_11,Order History,Verify placed orders appear accurately in user order history with status details,Positive,Medium
